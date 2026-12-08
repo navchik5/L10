@@ -1,0 +1,9 @@
+labels:
+  - includeSelectors: true
+    pairs:
+      app: devops-course-2026
+resources:
+  - redis.yml
+  - redis-service.yml
+  - flask.yml
+  - flask-service.yml
